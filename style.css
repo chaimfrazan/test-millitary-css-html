@@ -1,0 +1,272 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: rgb(22, 9, 31);
+}
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: black;
+  align-items: center;
+  color: rgb(0, 190, 0);
+  height: 3rem;
+  width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.logo {
+  background-color: chartreuse;
+  border-radius: 50%;
+}
+
+.logo:hover {
+  transform: rotate(0.5turn);
+  transition: 0.5s;
+}
+
+.button-navbar {
+  color: rgb(0, 190, 0);
+  background-color: black;
+  border-radius: 15px;
+  border-color: chartreuse;
+  padding: 6px;
+  font-size: 10px;
+  width: 8rem;
+}
+
+.sec1 {
+  display: flex;
+  background-color: rgb(32, 2, 39);
+  height: 15rem;
+  width: 70%;
+  border-radius: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+}
+
+.radar,
+.sweep {
+  position: absolute;
+}
+.radar {
+  overflow: hidden;
+  top: 15%;
+  left: 30%;
+  margin: -100px;
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 1px hsla(0, 0%, 0%, 0.5),
+    inset 0 0 0 1px hsla(0, 0%, 100%, 0.15);
+  background:
+    repeating-radial-gradient(
+      transparent 0 23px,
+      #287a33 24px 26px,
+      #0000 27px
+    ),
+    linear-gradient(transparent 49.75%, #0e4c42 0 50.25%, transparent 0) 50%
+      no-repeat,
+    linear-gradient(90deg, transparent 49.75%, #0e4c42 0 50.25%, transparent 0)
+      50% no-repeat,
+    linear-gradient(#333, #111);
+  background-size:
+    100%,
+    218px 218px,
+    218px 218px,
+    100%;
+}
+.sweep {
+  box-sizing: border-box;
+  top: 16px;
+  left: 16px;
+  border-right: solid 1px hsla(145, 50%, 40%, 0.3);
+  width: 108px;
+  height: 108px;
+  border-radius: 100% 0 0 0;
+  transform-origin: 100% 100%;
+  background: linear-gradient(
+    50deg,
+    rgba(34, 34, 34, 0) 56%,
+    hsla(145, 50%, 40%, 1)
+  );
+  animation: sweep 5s infinite linear;
+}
+@keyframes sweep {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sec1-time {
+  color: rgb(0, 190, 0);
+  margin-left: 60%;
+  justify-items: center;
+  margin-top: 7%;
+}
+
+.sec1:hover {
+  border: 1px solid rgb(0, 190, 0);
+  background-color: #113315;
+  transition: 1s;
+}
+
+.buttons {
+  margin-left: 15%;
+  margin-top: 1%;
+}
+
+.buttons button {
+  background-color: rgb(32, 2, 39);
+  border-radius: 15px;
+  color: aliceblue;
+  margin: 10px;
+  width: 8rem;
+  font-size: 0.8em;
+  padding: 10px;
+}
+
+.buttons button:hover {
+  border: 1px solid rgb(0, 190, 0);
+  background-color: #113315;
+  transform: translate(0, -0.3rem);
+  transition: 1s;
+}
+
+.blokes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-gap: 5px;
+  height: 100px;
+  width: 70%;
+  padding: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.blok1,
+.blok2,
+.blok3,
+.blok4 {
+  background-color: rgb(32, 2, 39);
+  color: aliceblue;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.blok1:hover {
+  border: 1px solid rgb(0, 190, 0);
+  transform: rotate(0.01turn);
+  transition: 1s;
+}
+.blok2:hover {
+  border: 1px solid rgb(0, 190, 0);
+  transform: rotate(0.01turn);
+  transition: 1s;
+}
+.blok3:hover {
+  border: 1px solid rgb(0, 190, 0);
+  transform: rotate(0.01turn);
+  transition: 1s;
+}
+.blok4:hover {
+  border: 1px solid rgb(0, 190, 0);
+  transform: rotate(0.01turn);
+  transition: 1s;
+}
+
+.blok1,
+.blok3 {
+  border-left: 4px solid #287a33;
+}
+
+.blok2,
+.blok4 {
+  border-left: 4px solid orange;
+}
+
+.blok1 h6 {
+  border: 1px solid rgb(201, 1, 1);
+  width: 50px;
+  border-radius: 3px;
+  color: rgb(201, 1, 1);
+  text-align: center;
+}
+.blok3 h6 {
+  border: 1px solid rgb(0, 190, 0);
+  width: 50px;
+  border-radius: 3px;
+  color: rgb(0, 190, 0);
+  text-align: center;
+}
+
+.blok2 h6,
+.blok4 h6 {
+  border: 1px solid orange;
+  width: 50px;
+  border-radius: 3px;
+  color: orange;
+  text-align: center;
+}
+
+.threat {
+  margin-top: 20px;
+  display: flex;
+  border: 1px solid rgb(201, 1, 1);
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  color: rgb(201, 1, 1);
+  justify-content: center;
+  height: 40px;
+  border-radius: 5px;
+}
+
+.threat:hover {
+  background-color: rgb(102, 4, 4);
+  transform: scale(1.05);
+  transition: 1s;
+}
+
+.threat p {
+  margin-top: 10px;
+}
+
+.footer {
+  margin-top: 40px;
+  height: 70px;
+  display: flex;
+  justify-content: space-around;
+  background-color: black;
+  color: white;
+}
+
+.f1 {
+  margin-top: 12px;
+  color: #287a33;
+}
+.f3,
+.f2 {
+  margin-top: 12px;
+  color: white;
+}
+
+.f3:hover,
+.f2:hover {
+  color: #287a33;
+  transform: translate(0, -0.3rem);
+  transition: 1s;
+}
+
+.f1:hover {
+  color: #287a33;
+  transform: translate(0, -0.3rem);
+  transition: 1s;
+}
